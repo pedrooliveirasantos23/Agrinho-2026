@@ -1,4 +1,6 @@
 # Agrinho-2026
+Pedro Emanoel Oliveira Santos
+
 A criação de um site voltado ao tema do Agrinho 2026 tem como objetivo ampliar o acesso à informação, à educação e à conscientização sobre a importância da relação entre o campo e a cidade, promovendo o conhecimento de forma dinâmica, interativa e acessível para toda a comunidade escolar e para a sociedade em geral.
 
 Por meio da plataforma digital, será possível reunir conteúdos educativos, pesquisas, notícias, imagens, vídeos e projetos desenvolvidos pelos estudantes, valorizando o aprendizado e incentivando a troca de experiências. Além disso, o site servirá como um espaço de divulgação das ações realizadas no âmbito do programa Agrinho, destacando a relevância da sustentabilidade, da cidadania, da inovação e da preservação dos recursos naturais.
